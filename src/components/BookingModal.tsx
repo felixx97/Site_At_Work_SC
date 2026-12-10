@@ -107,7 +107,7 @@ export default function BookingModal({
                 {[
                   "Visita Guiada · Salas Privativas (15 a 70m²)",
                   "Reserva de Sala de Reunião Executiva (TV 55\")",
-                  "Day Use · Diária de Coworking (R$ 30)",
+                  "Day Use · Diária de Coworking (R$ 35)",
                   "Consultoria Rápida · Abertura de Endereço Fiscal",
                 ].map((option) => (
                   <button

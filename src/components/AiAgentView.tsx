@@ -124,7 +124,7 @@ ${FAQ_ITEMS.map((f) => `Q: ${f.question}\nA: ${f.answer}`).join("\n\n")}
   };
 
   const aiPrompt = encodeURIComponent(
-    `Analise os planos da empresa At Work SC (localizada na Rod. SC-401, 4190 - Florianópolis, https://atworksc.com.br): Plano 1 Endereço Fiscal a R$ 54,90/mês (CNPJ Serviços), Plano 2 Endereço Fiscal com Inscrição Estadual a R$ 94,90/mês (Comércio e E-commerce), Diária de Coworking R$ 30/dia, Mensalista 24/7 R$ 450/mês e Salas Privativas de 15 a 70m². Me ajude a escolher o melhor plano para minha empresa e compare a economia com um aluguel tradicional.`
+    `Analise os planos da empresa At Work SC (localizada na Rod. SC-401, 4190 - Florianópolis, https://atworksc.com.br): Plano 1 Endereço Fiscal a R$ 54,90/mês (CNPJ Serviços), Plano 2 Endereço Fiscal com Inscrição Estadual a R$ 94,90/mês (Comércio e E-commerce), Diária de Coworking R$ 35/dia, Mensalista 24/7 R$ 450/mês e Salas Privativas de 15 a 70m². Me ajude a escolher o melhor plano para minha empresa e compare a economia com um aluguel tradicional.`
   );
 
   return (
@@ -258,7 +258,7 @@ ${FAQ_ITEMS.map((f) => `Q: ${f.question}\nA: ${f.answer}`).join("\n\n")}
           <div className="bg-slate-900/80 border border-slate-800 rounded-xl p-4">
             <div className="text-xs text-slate-400 uppercase">Coworking Access</div>
             <div className="text-lg font-bold text-white mt-1">24/7 Monthly · R$ 450</div>
-            <div className="text-xs text-slate-400 mt-1">Day Pass: R$ 30/day | Suites: 15-70m²</div>
+            <div className="text-xs text-slate-400 mt-1">Day Pass: R$ 35/day | Suites: 15-70m²</div>
           </div>
 
           <div className="bg-slate-900/80 border border-slate-800 rounded-xl p-4">

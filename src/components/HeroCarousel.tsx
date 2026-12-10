@@ -63,7 +63,7 @@ export default function HeroCarousel({ onOpenBooking }: HeroCarouselProps) {
       title: "Coworking & Salas Privativas",
       subtitle:
         "Ambiente moderno na SC-401 combinando conforto, natureza e inovação. Oferecemos escritórios privativos de 15 a 70m², estações de trabalho 24/7, salas de reunião e copa completa.",
-      priceHighlight: "Diárias a partir de R$ 30,00 ou Mensal 24/7",
+      priceHighlight: "Diárias a partir de R$ 35,00 ou Mensal 24/7",
       bullets: [
         "Salas privativas mobiliadas p/ equipes (15m² a 70m²)",
         "Acesso 24 horas p/ mensalistas e segurança 24h",
@@ -114,7 +114,7 @@ export default function HeroCarousel({ onOpenBooking }: HeroCarouselProps) {
       title: "Trabalhe Conectado ao Lado do Passeio Primavera",
       subtitle:
         "Estações compartilhadas e escritórios privativos de 15 a 70m² para times de todos os portes com revezamento inteligente da equipe.",
-      priceHighlight: "Diárias R$ 30 · Mensal 24/7 R$ 450",
+      priceHighlight: "Diárias R$ 35 · Mensal 24/7 R$ 450",
       perks: [
         "Acesso 24/7 com biometria e segurança monitorada",
         "Salas privativas mobiliadas prontas para operar",

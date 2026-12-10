@@ -108,7 +108,7 @@ export const COWORKING_PLANS: PlanItem[] = [
     id: "cowork-day",
     name: "Day Use · Posição Individual",
     subtitle: "Pague apenas pelo dia que usar, com estrutura completa na SC-401",
-    price: "R$ 30,00",
+    price: "R$ 35,00",
     period: "/dia",
     badge: "Passe Diário Flexível",
     highlight: false,
