@@ -89,7 +89,7 @@ export default function HomePage() {
                   </p>
                   <p className="text-neutral-600 text-sm sm:text-base leading-relaxed">
                     Oferecemos <strong>endereço fiscal, endereço fiscal com inscrição
-                    estadual</strong> e gestão de correspondências com aviso no WhatsApp, além de{" "}
+                      estadual</strong> e gestão de correspondências com aviso no WhatsApp, além de{" "}
                     <strong>salas privativas mobiliadas (15 a 70m²)</strong> perfeitas para times de
                     todos os portes, com possibilidade de revezamento entre os membros da equipe.
                   </p>
@@ -153,11 +153,10 @@ export default function HomePage() {
                 {FISCAL_PLANS.map((plan) => (
                   <div
                     key={plan.id}
-                    className={`rounded-3xl p-8 sm:p-9 flex flex-col justify-between transition-all duration-300 ease-out group relative overflow-hidden transform hover:-translate-y-2 hover:shadow-2xl bg-white ${
-                      plan.highlight
+                    className={`rounded-3xl p-8 sm:p-9 flex flex-col justify-between transition-all duration-300 ease-out group relative overflow-hidden transform hover:-translate-y-2 hover:shadow-2xl bg-white ${plan.highlight
                         ? "border-2 border-black shadow-xl ring-2 ring-black/5"
                         : "border border-neutral-200/90 hover:border-[#6EC1E4] hover:ring-2 hover:ring-[#6EC1E4]/30 shadow-2xs"
-                    }`}
+                      }`}
                   >
                     {/* Top Ambient Glow on Hover */}
                     <div className="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-r from-transparent via-[#6EC1E4] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
@@ -165,11 +164,10 @@ export default function HomePage() {
                     <div>
                       <div className="flex items-center justify-between gap-2 mb-4">
                         <span
-                          className={`inline-block px-3 py-1 rounded-full text-xs font-semibold transition ${
-                            plan.highlight
+                          className={`inline-block px-3 py-1 rounded-full text-xs font-semibold transition ${plan.highlight
                               ? "bg-black text-white"
                               : "bg-neutral-100 text-neutral-700 group-hover:bg-[#6EC1E4]/20 group-hover:text-[#0369A1]"
-                          }`}
+                            }`}
                         >
                           {plan.badge}
                         </span>
@@ -203,11 +201,10 @@ export default function HomePage() {
                       )}`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className={`w-full py-4 px-6 rounded-full font-semibold text-base text-center flex items-center justify-center gap-2 transition-all duration-200 group-hover:shadow-md cursor-pointer ${
-                        plan.highlight
+                      className={`w-full py-4 px-6 rounded-full font-semibold text-base text-center flex items-center justify-center gap-2 transition-all duration-200 group-hover:shadow-md cursor-pointer ${plan.highlight
                           ? "bg-black hover:bg-neutral-800 text-white"
                           : "bg-neutral-100 hover:bg-black hover:text-white text-neutral-900 group-hover:bg-black group-hover:text-white"
-                      }`}
+                        }`}
                     >
                       <span>Contratar</span>
                       <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -294,11 +291,10 @@ export default function HomePage() {
                 {COWORKING_PLANS.map((plan) => (
                   <div
                     key={plan.id}
-                    className={`rounded-3xl p-7 flex flex-col justify-between transition-all duration-300 ease-out group relative overflow-hidden transform hover:-translate-y-2 hover:shadow-2xl ${
-                      plan.highlight
+                    className={`rounded-3xl p-7 flex flex-col justify-between transition-all duration-300 ease-out group relative overflow-hidden transform hover:-translate-y-2 hover:shadow-2xl ${plan.highlight
                         ? "bg-[#F8FAFC] border-2 border-black shadow-xl ring-2 ring-black/5"
                         : "bg-white border border-neutral-200/90 hover:border-[#6EC1E4] hover:ring-2 hover:ring-[#6EC1E4]/30 shadow-2xs"
-                    }`}
+                      }`}
                   >
                     {/* Top Ambient Glow on Hover */}
                     <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-transparent via-[#6EC1E4] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
@@ -420,7 +416,7 @@ export default function HomePage() {
                     onClick={() =>
                       setLightboxImage({
                         src: "/images/original/IMG_4039.jpg",
-                        title: "Escritório Privativo com Iluminação Natural",
+                        title: "Escritório Privativo",
                         description:
                           "Ambiente reservado, mobiliado com cadeiras ergonômicas, armário de apoio, ar-condicionado e internet dedicada.",
                       })
@@ -758,11 +754,10 @@ export default function HomePage() {
                     <button
                       key={tab.id}
                       onClick={() => setGalleryFilter(tab.id as "all" | "real" | "concept")}
-                      className={`px-4 py-2 rounded-full text-xs font-medium transition cursor-pointer ${
-                        galleryFilter === tab.id
+                      className={`px-4 py-2 rounded-full text-xs font-medium transition cursor-pointer ${galleryFilter === tab.id
                           ? "bg-black text-white"
                           : "text-neutral-600 hover:text-black"
-                      }`}
+                        }`}
                     >
                       {tab.label}
                     </button>
@@ -934,9 +929,8 @@ export default function HomePage() {
                           {item.question}
                         </span>
                         <ChevronDown
-                          className={`w-5 h-5 text-neutral-500 shrink-0 transition-transform ${
-                            isOpen ? "rotate-180" : ""
-                          }`}
+                          className={`w-5 h-5 text-neutral-500 shrink-0 transition-transform ${isOpen ? "rotate-180" : ""
+                            }`}
                         />
                       </button>
                       {isOpen && (
@@ -1165,11 +1159,10 @@ export default function HomePage() {
         >
           <button
             onClick={() => setViewMode("human")}
-            className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-full text-xs font-medium transition cursor-pointer ${
-              viewMode === "human"
+            className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-full text-xs font-medium transition cursor-pointer ${viewMode === "human"
                 ? "bg-black text-white"
                 : "text-neutral-600 hover:text-black"
-            }`}
+              }`}
             title="Visualização para Humanos"
           >
             <User className="w-3.5 h-3.5" />
@@ -1177,11 +1170,10 @@ export default function HomePage() {
           </button>
           <button
             onClick={() => setViewMode("ai")}
-            className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-full text-xs font-medium transition cursor-pointer ${
-              viewMode === "ai"
+            className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-full text-xs font-medium transition cursor-pointer ${viewMode === "ai"
                 ? "bg-black text-[#6EC1E4]"
                 : "text-neutral-600 hover:text-black"
-            }`}
+              }`}
             title="Modo otimizado para leitura de IA e LLMs"
           >
             <Bot className="w-3.5 h-3.5 text-[#0284C7]" />
